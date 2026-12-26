@@ -1,21 +1,21 @@
 {
     "users": [
         {
-            "id": "uid007",
+            "id": "user007",
             "name": "Christopher Moulton",
             "email": "cm@example.com",
             "role": "user"
         }
         ,
         {
-            "id": "uid008",
+            "id": "user008",
             "name": "Fritzshad Moulton",
             "email": "fm@example.com",
             "role": "user"
         }
         ,
         {
-            "id": "uid012",
+            "id": "user012",
             "name": "Alaina Pickett",
             "email": "ap@example.com",
             "role": "user"
