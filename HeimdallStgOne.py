@@ -8,16 +8,17 @@ conversationEnd = False
 while (conversationEnd == False):
     text = input("What's your querey:")
     print("you said:" + text)
+    text = text.lower()
     
     if (text == ""):
         print("I'm waiting...")
-    elif (text == "Name?"):
+    elif (text == "name?"):
         print("I'm Heimdall, the goat. " \
         "I was made by Christopher Moulton. " \
         "Got anymore questions?")
-    elif (text == "Joe?"):
+    elif (text == "joe?"):
         print("Mama.")
-    elif(text == "What can you do?"):
+    elif(text == "what can you do?"):
         print("For now, my responses are predetermined. " \
         "Assuming you're reading my code, you can see how I respond.")
     elif(text == "end convo"):

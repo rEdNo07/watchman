@@ -1,0 +1,24 @@
+{
+    "users": [
+        {
+            "id": "uid007",
+            "name": "Christopher Moulton",
+            "email": "cm@example.com",
+            "role": "user"
+        }
+        ,
+        {
+            "id": "uid008",
+            "name": "Fritzshad Moulton",
+            "email": "fm@example.com",
+            "role": "user"
+        }
+        ,
+        {
+            "id": "uid012",
+            "name": "Alaina Pickett",
+            "email": "ap@example.com",
+            "role": "user"
+        }
+    ]
+}
