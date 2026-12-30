@@ -1,6 +1,22 @@
 {
-    "memory": [
-        
+    "memories": [
+        {
+            "text": "This is a test note.",
+            "user": "Christopher Moulton"
+        },
+        {
+            "text": "that i have a job",
+            "user": "Christopher Moulton"
+        },
+        {
+            "text": "my job app",
+            "user": "Christopher Moulton",
+            "timestamp": "2026-12-30T13:59:51.450185+00:00"
+        },
+        {
+            "text": "the time",
+            "user": "Alaina Pickett",
+            "timestamp": "2026-12-30-09:04:00"
+        }
     ]
-    
 }

@@ -1,0 +1,38 @@
+{
+    "info": [
+        {
+            "name": "Heimdall",
+            "creator": "Christopher Moulton",
+            "version": "1.0"
+        }
+    ],
+    "commandCheck":{
+        
+        "checkUser": ["what is my name", 
+                    "who am i"],
+        
+        "checkHeimdall": ["name", 
+                        "who are you", 
+                        "what are you", 
+                        "tell me about yourself", 
+                        "introduce yourself", 
+                        "about you", 
+                        "who art thou"],
+        
+        "checkCya": ["cya"],
+        
+        "checkWhatCanYouDo": ["what can you do"],
+        
+        "checkNote": ["remember",
+                      "keep in mind",
+                      "note",
+                    "save"],
+
+        "returnNote": ["show my notes",
+                       "what are my notes",
+                       "list my notes",
+                        "recall my notes",
+                        "what did I note",
+                        "what have i told you"]
+    }
+}
