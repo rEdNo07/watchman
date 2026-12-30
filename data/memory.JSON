@@ -1,41 +1,6 @@
 {
-    "modes": [
-        {
-            "id": 2007,
-            "name": "Heimdall",
-            "email": "admin@example.com",
-            "role": "admin"
-
-        }
-        ,
-        {
-            "id": 2008,
-            "name": "Thor Odinson",
-            "email": "thor@example.com",
-            "role": "Combat Strategist personality."
-        }
-        ,
-        {
-            "id": 2009,
-            "name": "Loki Laufeyson",
-            "email": "loki@example.com",
-            "role": "Tactician personality."
-        }
+    "memory": [
+        
     ]
-    ,
-    "users": [
-        {
-            "id": 1,
-            "name": "Christopher Moulton",
-            "email": "cm@example.com",
-            "role": "user"
-        }
-        ,
-        {
-            "id": 2,
-            "name": "Fritzshad Moulton",
-            "email": "fm@example.com",
-            "role": "user"
-        }
-    ]
+    
 }

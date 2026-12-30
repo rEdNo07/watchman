@@ -1,25 +1,28 @@
 {
     "modes": [
         {
-            "id": 2007,
+            "id": "00",
             "name": "Heimdall",
-            "email": "admin@example.com",
-            "role": "admin"
+            "role": "Main (Overseer) personality."
 
         }
         ,
         {
-            "id": 2008,
+            "id": "01",
             "name": "Thor Odinson",
-            "email": "thor@example.com",
-            "role": "Combat Strategist personality."
+            "role": "Combat Strategist (Hardware) personality."
         }
         ,
         {
-            "id": 2009,
+            "id": "02",
             "name": "Loki Laufeyson",
-            "email": "loki@example.com",
-            "role": "Tactician personality."
+            "role": "Tactician (Software) personality."
+        }
+        ,
+                {
+            "id": "03",
+            "name": "Odin",
+            "role": "All-Father (Admin) personality."
         }
     ]
 }
