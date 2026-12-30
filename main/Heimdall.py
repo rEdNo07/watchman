@@ -1,9 +1,5 @@
 #The goal is to get it to take an input, process it, and respond back. 
-#This will essentially be a big if-else statement.
-
-import json
-from pprint import pprint
-import sys
+#This will essentially be a big if-else statement. 
 import functions
 
 activeUser = None
@@ -41,8 +37,3 @@ while (conversationEnd == False):
 
 
 
-
-# with open("data/users.JSON", "r") as file:
-#     user = json.load(file)
-
-# pprint(user["users"][0], width = 40)

@@ -3,6 +3,22 @@ import os
 import commands
 import time
 import sys
+sys.path.append(".")
+import helpers.gemini as gemini
+
+# def loadHeimdall():
+#     with open('data/heimdall.JSON', 'r') as file:
+#         return json.load(file)
+
+
+# def loadMemory():
+#     with open('data/memory.JSON', 'r') as file:
+#         return json.load(file)
+
+# def loadUsers():
+#     with open('data/users.JSON', 'r') as file:
+#         return json.load(file)
+
 
 def nameConfirmation(id_name):
 
@@ -92,6 +108,17 @@ def noteRetriever(activeUser):
 
 
 
+def geminiHandler(text, activeUser):
+    text = text.removeprefix("/gemini").strip()
+    if (text == ""):
+        print("No message provided for Gemini, please provide a message.")
+        return
+    else:
+        print(f"Sending message to Gemini: {text}")
+        print("Gemini said: " + gemini.askGemini(text))
+
+
+
 def queryHandler(text, activeUser):
     
     with open('data/heimdall.JSON', 'r') as file:
@@ -124,9 +151,12 @@ def queryHandler(text, activeUser):
 
     elif(text in heimdall["commandCheck"]["returnNote"]):
         noteRetriever(activeUser)
-    
+
+    elif(text.startswith("/gemini")):
+        geminiHandler(text, activeUser)
+
     elif(text == "hardEND"):
-        sys.exit()
+        sys.exit(0)
     
     else:
                 print("Invalid Command...")
