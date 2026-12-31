@@ -156,7 +156,8 @@ def queryHandler(text, activeUser):
         geminiHandler(text, activeUser)
 
     elif(text == "hardEND"):
-        sys.exit(0)
+        print("Hard end command received.")
+        return True
     
     else:
                 print("Invalid Command...")
