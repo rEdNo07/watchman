@@ -39,6 +39,24 @@
             "recall my notes",
             "what did I note",
             "what have i told you"
+        ],
+        "timeCheck": [
+            "what time is it",
+            "tell me the time",
+            "current time",
+            "what is the time",
+            "tell me the current time",
+            "what is the current time",
+            "tell me the time now",
+            "time"
+        ],
+        "dateCheck": [
+            "what is the date",
+            "tell me the date",
+            "current date",
+            "what is the current date",
+            "tell me the current date",
+            "date"
         ]
     }
 }

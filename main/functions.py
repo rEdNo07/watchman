@@ -155,7 +155,13 @@ def queryHandler(text, activeUser):
     elif(text.startswith("/gemini")):
         geminiHandler(text, activeUser)
 
-    elif(text == "hardEND"):
+    elif(text in heimdall["commandCheck"]["timeCheck"]):
+        print("The current time is: " + time.strftime("%H:%M:%S"))
+
+    elif(text in heimdall["commandCheck"]["dateCheck"]):
+        print("The date is: " + time.strftime("%Y-%m-%d"))
+    
+    elif(text == "forcehardend"):
         print("Hard end command received.")
         return True
     
